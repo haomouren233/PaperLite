@@ -2,7 +2,7 @@
 
 一个面向大学生的轻量级 PDF 论文与课程课件速读工具。无需部署复杂的本地向量数据库，直接利用大模型长上下文能力，实现**结构化速读、带页码溯源的精准问答、自动出题自测**以及 **Markdown 笔记一键导出**。
 
-![运行效果预览](demo.jpg)
+![运行效果预览](demo.png)
 
 ## ✨ 核心亮点
 - **零门槛轻量架构**：告别繁琐的向量库配置，直接提取带 `[Page X]` 页码标记的全文，兼顾阅读连贯性与精准溯源。
@@ -19,5 +19,5 @@
 
 1. **克隆项目到本地**
    ```bash
-   git clone [https://github.com/你的GitHub用户名/paper-lite.git](https://github.com/你的GitHub用户名/paper-lite.git)
+   git clone [https://github.com/你的GitHub用户名/paper-lite.git](https://github.com/haomouren233/paper-lite.git)
    cd paper-lite
